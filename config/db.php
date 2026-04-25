@@ -1,6 +1,6 @@
 <?php
 $host = 'localhost';
-$dbname = 'event_managment';
+$dbname = 'event_management';
 $username = 'root';
 $password = '';
 
